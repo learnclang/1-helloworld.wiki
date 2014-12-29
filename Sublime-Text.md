@@ -2,16 +2,15 @@
 
 This page contains guidance on how to use [Sublime Text][sublime] for development with C.
 
-- Compiling
-  - [Compiling with Clang](#compiling-with-clang)
-  - Compiling with GCC
-  - Compiling with MinGW
+To compile and run with Sublime Text, create a new Build System with the following. In a nutshell, the build script says to compile with `clang` upon hitting F7 or CTRL-b, and to *compile and run* with CTRL-SHIFT-b.
 
-### Compiling with Clang
+For more information on how to set up a build system in Sublime, see here.
 
-To compile and run with Sublime Text, create a new Build System with the following.
+- http://docs.sublimetext.info/en/latest/file_processing/build_systems.html
 
-**C.sublime-build**
+#### Build System
+
+Paste the following into a new build system, replace `clang` with the compiler of your choice; e.g. `gcc`, and name the resulting file `C.sublime-build`.
 
 ```json
 {
@@ -27,8 +26,6 @@ To compile and run with Sublime Text, create a new Build System with the followi
     ]
 }
 ```
-
-In a nutshell, it says to compile with `clang` upon hitting F7 or CTRL-b, and to *compile and run* with CTRL-SHIFT-b.
 
 
 [sublime]: http://www.sublimetext.com/3
