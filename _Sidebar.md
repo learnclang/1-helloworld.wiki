@@ -22,7 +22,7 @@ Hello World
 **Tutorials**
 
 - [[Getting setup with GCC|Getting setup with GCC]]
-  - [[Introduction|GCC Introduction]]
-  - [[Preparing your environment|GCC Preparing your environment]]
-  - [[Writing `hello world`|GCC Writing `hello world`]]
-  - [[Compilation|GCC Compilation]]
+  1. [[Introduction|GCC Introduction]]
+  1. [[Environment|GCC Preparing your environment]]
+  1. [[Writing Code|GCC Writing `hello world`]]
+  1. [[Compilation|GCC Compilation]]
