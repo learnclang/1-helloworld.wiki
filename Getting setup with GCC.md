@@ -7,7 +7,6 @@ A start-to-finish guide to compiling your first program using GCC under Ubuntu 1
 - [Introduction](#introduction)
 - [Prerequisites](#prerequisites)
 - [Installing Ubuntu](#Installing Ubuntu)
-- [Installing GCC](#Installing GCC)
 - [Writing `hello world`](#Writing our `hello world` software)
 - [Compile and link `hello world`](#Compile and Link)
 
@@ -50,8 +49,67 @@ Once the machine have been created, head on into the settings and configure the 
 
 ##### Running Ubuntu
 
-[[https://cloud.githubusercontent.com/assets/2152766/5571799/fd34f822-8f8d-11e4-94dc-7a1610b3164e.png|width=400px]]
-
 Once you start the machine, pick all the default options and go grab a cup of coffee. Once it's done, it should look something like this.
 
+[[https://cloud.githubusercontent.com/assets/2152766/5572310/74602a06-8f94-11e4-8375-f5d5d6f1c882.png|width=400px]]
 
+#### Installing the virtual machine utilities
+
+At first, you'll notice that your cursor lags a little bit and that the refresh rate is close to 12 fps. A virtual machine host such as Virtual Box and VMWare Workstation both ship with drivers for the client that enables various accelerations, mainly to enhance the interactivity of the cursor and refresh rate.
+
+Let's install this now.
+
+1. In Virtual Box, under Devices
+2. Select `Insert Guest Additions CD Image`
+3. Ubuntu should prompt you for your password, enter it
+4. Next, it will ask you if you would like to auto-run the CD, click yes.
+
+If for some reason it fails, un-mount the CD and repeat steps 1-4 to try again.
+
+That's it, Ubuntu has been installed. Now let's move on to installing GCC, our compiler.
+
+#### Writing our `Hello, World` application
+
+As it happens, Ubuntu already comes with GCC installed, so all we need now is our source.
+
+In a terminal.
+
+```bash
+$  nano hello.c
+```
+
+Now paste the following source code.
+
+```bash
+#include <stdio.h>
+
+int main() {
+    printf("Hello, World!\n");
+    return 0;
+}
+```
+
+Exit `nano` by hitting CTRL-x followed by `y` to save the file. Then compile it.
+
+```bash
+$ gcc hello.c
+```
+
+By default, `gcc` will store the result in a file in the current directory as `a.out`. We can run this file like this.
+
+```bash
+$ ./a.out
+Hello, World!
+```
+
+#### Hello, World!
+
+That's it! We did it! The resulting `a.out` is a binary executable that you could run on any other machine under similar conditions as yours - that is, not Windows, but possibly other distributions Linux and certainly other installations of Ubuntu 12.04.
+
+For extra credit, you can pass a flag to `gcc` to make it output to a custom file.
+
+```bash
+$ gcc -o hello hello.c
+```
+
+This will produce the file `hello` right next to the source file.
