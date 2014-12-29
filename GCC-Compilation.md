@@ -19,7 +19,9 @@ For more information about where this binary will run, see here:
 
 - [[Binary Compatibility|Binary Compatibility]]
 
-For extra credit, you can pass a flag to `gcc` to make it output to a custom file.
+#### Extra Credit
+
+You can pass a flag to `gcc` to make it output to a custom file.
 
 ```bash
 $ gcc -o hello hello.c
