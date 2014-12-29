@@ -30,7 +30,7 @@ This guide applies to:
 
 #### Installing Ubuntu
 
-I will be running on a Windows machine, 8.1, running Ubuntu 12.04 on a virtual machine via Oracle Virtual Box. To follow along, you'll need Virtual Box and the installation disk of Ubuntu, both of which are free.
+I will be running on a Windows machine, 8.1, running Ubuntu 12.04 on a virtual machine via Oracle Virtual Box, but the same will apply to any of the aforementioned platforms. To follow along, you'll need Virtual Box and the installation disk of Ubuntu, both of which are free.
 
 - [Download Virtual Box](https://www.virtualbox.org/wiki/Downloads)
 - [Download Ubuntu](http://www.ubuntu.com/download/alternative-downloads)
