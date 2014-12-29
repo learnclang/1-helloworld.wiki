@@ -4,3 +4,7 @@
 * Source code is written
 * File is compiled
 * Executable is run
+
+- [Description of *compilation* and *linking*][compile]
+
+[compile]: http://www.cprogramming.com/compilingandlinking.html
