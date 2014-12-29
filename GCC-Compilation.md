@@ -24,7 +24,7 @@ For more information about where this binary will run, see here:
 You can pass a flag to `gcc` to make it output to a custom file.
 
 ```bash
-$ gcc -o hello hello.c
+$ gcc hello.c -o hello
 ```
 
 This will produce the file `hello` right next to the source file.
