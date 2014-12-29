@@ -1,3 +1,5 @@
+Rather than try and configure your personal environment, I'll be going through setting up a new environment using a virtual machine. The virtual machine will be running a freshly installed Ubuntu 12.04. This way, there should be little difference between your results and those shown here.
+
 I will be running on a Windows machine, 8.1, running Ubuntu 12.04 on a virtual machine via Oracle Virtual Box, but the same will apply to any of the aforementioned platforms. To follow along, you'll need Virtual Box and the installation disk of Ubuntu, both of which are free.
 
 - [Download Virtual Box](https://www.virtualbox.org/wiki/Downloads)
