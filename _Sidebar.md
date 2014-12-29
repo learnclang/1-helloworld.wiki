@@ -17,3 +17,7 @@ Hello World
 - [[Compiling the code|Compiling the code]]
 - [[Running the code|Running the code]]
 - [[Problems?|Problems?]]
+
+**Tutorials**
+
+- [[Tutorial 1 - GCC|Getting setup with GCC]]
