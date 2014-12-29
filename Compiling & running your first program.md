@@ -2,15 +2,15 @@ This project will help you get up to speed with the things you need  create and 
 
 * [[What is required ?|What is required ?]]
 * [[Basic workflow|Basic workflow]]
-* Which compiler should I use?
+* [[Which compiler should I use?|Which compiler should I use?]]
     * Windows users
-        * Visual Studio
-        * MinGW
+        * [[Visual Studio|Visual Studio]]
+        * [[MinGW|MinGW]]
     * Unix / Linux users
-        * Gcc
+        * [[Gcc|Gcc]]
     * MAC OSX
-        * XCode
-* Writing the code
-* Compiling the code
-* Running the code
-* Problems?
+        * [[XCode|XCode]]
+* [[Writing the code|Writing the code]]
+* [[Compiling the code|Compiling the code]]
+* [[Running the code|Running the code]]
+* [[Problems?|Problems?]]
