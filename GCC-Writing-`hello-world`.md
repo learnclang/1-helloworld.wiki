@@ -16,3 +16,6 @@ int main() {
 ```
 
 Exit `nano` by hitting CTRL-x followed by `y` to save the file. Then compile it.
+
+
+#### [[Next: GCC Compilation|GCC Compilation]]
