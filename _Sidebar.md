@@ -3,5 +3,4 @@ Hello World
 **Table of contents**
 
 - [[Home|home]]
-- [[Prerequisites|prerequisites]]
-- [[Guide|guide]]
+- [[What is required?|What is required?]]
