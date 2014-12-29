@@ -31,7 +31,7 @@ I will be running on a Windows machine, 8.1, running Ubuntu 12.04 on a virtual m
 
 Make sure you get version 12.04 of Ubuntu if you intend on following along with this tutorial. Next, install Virtual Box and run it.
 
-![image](https://cloud.githubusercontent.com/assets/2152766/5571552/0f6755ba-8f8b-11e4-9851-5a411cf54fe7.png)
+[[https://cloud.githubusercontent.com/assets/2152766/5571552/0f6755ba-8f8b-11e4-9851-5a411cf54fe7.png|width=400px]]
 
 ##### Configuring Virtual Box
 
@@ -39,11 +39,11 @@ Choose to create a new virtual machine, using all of the default settings that g
 
 Once the machine have been created, head on into the settings and configure the CD drive to point to the ISO installation disk of Ubuntu.
 
-![image](https://cloud.githubusercontent.com/assets/2152766/5571624/e865547a-8f8b-11e4-91e2-6736df3dcff0.png)
+[[https://cloud.githubusercontent.com/assets/2152766/5571624/e865547a-8f8b-11e4-91e2-6736df3dcff0.png|width=400px]]
 
 ##### Running Ubuntu
 
-![image](https://cloud.githubusercontent.com/assets/2152766/5571799/fd34f822-8f8d-11e4-94dc-7a1610b3164e.png)
+[[https://cloud.githubusercontent.com/assets/2152766/5571799/fd34f822-8f8d-11e4-94dc-7a1610b3164e.png|width=400px]]
 
 Once you start the machine, pick all the default options and go grab a cup of coffee. Once it's done, it should look something like this.
 
