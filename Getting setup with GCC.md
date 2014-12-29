@@ -4,13 +4,14 @@ A start-to-finish guide to compiling your first program using GCC under Ubuntu 1
 
 **Table of contents**
 
+- [Introduction](#introduction)
 - [Prerequisites](#prerequisites)
 - [Installing Ubuntu](#Installing Ubuntu)
 - [Installing GCC](#Installing GCC)
 - [Writing `hello world`](#Writing our `hello world` software)
 - [Compile and link `hello world`](#Compile and Link)
 
-#### Overview
+#### Introduction
 
 Rather than try and configure your personal environment, I'll be going through setting up a new environment using a virtual machine. The virtual machine will be running a freshly installed Ubuntu 12.04. This way, there should be little difference between your results and those shown here.
 
