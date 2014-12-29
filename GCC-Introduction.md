@@ -12,4 +12,4 @@ This guide applies to.
 
 So, if you're ready to rumble, let's go!
 
-#### [[Next: Preparing your environment >>>|GCC Preparing your environment]]
+#### [[Next: Preparing your environment|GCC Preparing your environment]]
