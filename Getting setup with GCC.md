@@ -10,4 +10,4 @@ A start-to-finish guide to compiling your first program using GCC under Ubuntu 1
 1. [[Compilation|GCC Compilation]]
 
 
-#### [[Next: Introduction >>>|GCC Introduction]]
+#### [[Next: Introduction|GCC Introduction]]
