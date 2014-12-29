@@ -1,1 +1,1 @@
-placeholder
+*What about adding this section explaining that if they run into problems trying to follow this project they should create an issue so it can get addressed in future versions of the project? We could also specify how to collaborate with us and get involved so no one is afraid to chip in and be part of the learning experience.*
