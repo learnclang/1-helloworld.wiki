@@ -2,6 +2,4 @@
 
 This project will help you get up to speed with the things you need  create and run C programs. It will explain what is needed and the steps that need to be taken in order to `compile` and `run` your code.
 
-Refer to the table of contents to jump to the various pages.
-
 #### [[Next: What is required? >>>|what-is-required?]]
