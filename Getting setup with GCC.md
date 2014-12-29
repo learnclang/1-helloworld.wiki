@@ -4,10 +4,10 @@ A start-to-finish guide to compiling your first program using GCC under Ubuntu 1
 
 **Table of contents**
 
-1. [[Introduction|Introduction]]
-1. [[Preparing your environment|Preparing your environment]]
-1. [[Writing `hello world`|Writing `hello world`]]
-1. [[Compilation|Compilation]]
+1. [[Introduction|GCC Introduction]]
+1. [[Preparing your environment|GCC Preparing your environment]]
+1. [[Writing `hello world`|GCC Writing `hello world`]]
+1. [[Compilation|GCC Compilation]]
 
 #### Introduction
 
