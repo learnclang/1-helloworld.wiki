@@ -4,7 +4,6 @@ Hello World
 
 - [[Home|home]]
 - [[What is required?|What is required?]]
-- [[What is compile and link?|What is compile and link?]]
 - [[Basic workflow|Basic workflow]]
 - [[Which compiler should I use?|Which compiler should I use?]]
     - Windows users
