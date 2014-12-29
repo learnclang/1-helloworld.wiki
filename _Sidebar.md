@@ -5,6 +5,7 @@ Hello World
 - [[Home|home]]
 - [[Prerequisites|Prerequisites]]
 - [[Basic workflow|Basic workflow]]
+- [[Binary Compatibility|Binary Compatibility]]
 - [[Which compiler should I use?|Which compiler should I use?]]
     - Windows users
         - [[Visual Studio|Visual Studio]]
