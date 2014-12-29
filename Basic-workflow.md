@@ -1,4 +1,5 @@
-*It would be nice to represent the following with a flowchart*
+![image](https://cloud.githubusercontent.com/assets/2152766/5571309/bc75fc06-8f87-11e4-8e48-3a3d7a8736c8.png)
+> Source: http://www.tenouk.com/Module1.html
 
 * Source code is written
 * File is compiled
