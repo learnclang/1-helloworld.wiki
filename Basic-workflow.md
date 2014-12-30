@@ -6,5 +6,9 @@
 * Object is linked into an executable
 * Executable is run
 
+A more detailed description can be found here:
+
+- [[A Brief Story About Compiling|A-Brief-Story-About-Compiling]]
+
 For a description of compilation versus linking, see here.
 - http://www.cprogramming.com/compilingandlinking.html
