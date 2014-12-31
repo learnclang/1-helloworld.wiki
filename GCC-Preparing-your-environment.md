@@ -41,7 +41,7 @@ Let's install this now.
 
 If for some reason it fails, un-mount the CD and repeat steps 1-4 to try again.
 
-#### `The headers for the current running kernel were not found`
+##### `The headers for the current running kernel were not found`
 
 The installation might tell you that it's missing some headers, but not to worry, those won't be necessary for this particular tutorial.
 
