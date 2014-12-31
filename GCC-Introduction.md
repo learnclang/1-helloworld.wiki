@@ -1,4 +1,4 @@
-In this guide I will walk you through the installation and compilation of your first program using GCC. I will first walk you through the installation of Ubuntu 12.04 on a virtual machine, just so we're all on the same page, and then move onto how to install and configure GCC.
+In this guide I will walk you through the installation and compilation of your first program using GCC. I will first walk you through the installation of Ubuntu 12.04 on a virtual machine, just so we're all on the same page, and then move onto writing and compiling a program that prints "Hello, World!" to your terminal and then exits.
 
 This guide applies to.
 
