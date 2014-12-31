@@ -5,7 +5,8 @@ Hello World
 - [[Home|home]]
 - [[Prerequisites|Prerequisites]]
 - [[Basic workflow|Basic workflow]]
-- [[Binary Compatibility|Binary Compatibility]]
+- [Binary Compatibility](https://github.com/learnclang/current/issues/2)
+- [Coding Style](https://github.com/learnclang/current/issues/1)
 - [[Which compiler should I use?|Which compiler should I use?]]
     - Windows users
         - [[Visual Studio|Visual Studio]]
