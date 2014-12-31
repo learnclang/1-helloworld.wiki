@@ -2,6 +2,8 @@ Rather than try and configure your personal environment, I'll be going through s
 
 Alternatively, you could skip this part and try to follow along in your current environment. Should you run into trouble, come back and follow the steps below.
 
+#### [`Skip this step ->`](GCC Writing `hello world`)
+
 #### Getting started
 
 I will be running on a Windows machine, 8.1, running Ubuntu 12.04 on a virtual machine via Oracle Virtual Box, but the same will apply to any of the aforementioned platforms. To follow along, you'll need Virtual Box and the installation disk of Ubuntu, both of which are free.
