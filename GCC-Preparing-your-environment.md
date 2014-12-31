@@ -27,7 +27,7 @@ Once you start the machine, pick all the default options and go grab a cup of co
 
 [[https://cloud.githubusercontent.com/assets/2152766/5572310/74602a06-8f94-11e4-8375-f5d5d6f1c882.png|width=400px]]
 
-#### Installing the virtual machine utilities
+#### Installing the virtual machine utilities (optional)
 
 At first, you'll notice that your cursor lags a little bit and that the refresh rate is close to 12 fps. A virtual machine host such as Virtual Box and VMWare Workstation both ship with drivers for the client that enables various accelerations, mainly to enhance the interactivity of the cursor and refresh rate.
 
@@ -36,7 +36,8 @@ Let's install this now.
 1. In Virtual Box, under Devices
 2. Select `Insert Guest Additions CD Image`
 3. Ubuntu should prompt you for your password, enter it
-4. Next, it will ask you if you would like to auto-run the CD, click yes.
+4. Next, it will ask you if you would like to auto-run the CD, click yes
+5. Restart Ubuntu
 
 If for some reason it fails, un-mount the CD and repeat steps 1-4 to try again.
 
