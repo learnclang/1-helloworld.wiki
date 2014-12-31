@@ -6,7 +6,7 @@ In a terminal, type the following.
 $  nano hello.c
 ```
 
-Now paste the following source code.
+Now type the following source code.
 
 ```bash
 #include <stdio.h>
