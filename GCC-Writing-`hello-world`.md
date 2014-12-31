@@ -1,3 +1,5 @@
+![image](https://cloud.githubusercontent.com/assets/2152766/5586742/1501c528-90d0-11e4-991b-317ad5bb183b.png)
+
 In a terminal, type the following.
 
 ```bash
