@@ -1,4 +1,4 @@
-Hello World
+Compiling your first `Hello World` program.
 
 **Table of contents**
 
