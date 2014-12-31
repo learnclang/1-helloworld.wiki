@@ -27,3 +27,6 @@ Compiling your first `Hello World` program.
   1. [[Environment|GCC Preparing your environment]]
   1. [[Writing Code|GCC Writing `hello world`]]
   1. [[Compilation|GCC Compilation]]
+- [[Getting setup with Clang|Getting setup with Clang]]
+  1. [[Introduction|Clang Introduction]]
+  1. [[Compilation|Clang Compilation]]
