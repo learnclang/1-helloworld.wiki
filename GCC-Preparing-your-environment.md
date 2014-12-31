@@ -41,6 +41,6 @@ Let's install this now.
 
 If for some reason it fails, un-mount the CD and repeat steps 1-4 to try again.
 
-That's it, Ubuntu has been installed. Now let's move on to installing GCC, our compiler.
+That's it, Ubuntu has been installed. Now let's move on to writing the code!
 
 #### [[Next: Writing `hello world`|GCC Writing `hello world`]]
