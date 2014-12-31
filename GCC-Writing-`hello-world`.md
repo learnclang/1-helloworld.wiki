@@ -17,7 +17,10 @@ int main() {
 }
 ```
 
-Exit `nano` by hitting CTRL-x followed by `y` to save the file. Then compile it.
+**Save the file**
 
+1. Press `Ctrl + X` to exit `nano`
+2. Press `Y` to save the changes
+3. Press `Enter`, or enter a new file name and then press `Enter`.
 
 #### [`Next: Compilation ->`](GCC Compilation)
