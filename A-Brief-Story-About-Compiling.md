@@ -84,6 +84,8 @@ eg:
 * Clang - Clang is a compiler front end for the C, C++, Objective-C and Objective-C++ programming languages. It uses LLVM as its back end and has been part of the LLVM release cycle since LLVM 2.6.
 * LLVM(Low Level Virtual Machine) - LLVM Project is a collection of modular and reusable compiler and toolchain technologies. More at [LLVM Wiki](http://en.wikipedia.org/wiki/LLVM)
 
+![](http://www.codeproject.com/KB/recipes/Parser_Expression/compile_phases.jpg)
+
 ### Assembler
  It takes the assembly source code and produces an assembly listing with offsets. The assembler output is stored in an object file.
 
