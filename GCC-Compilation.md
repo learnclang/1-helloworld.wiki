@@ -17,7 +17,7 @@ That's it! We did it! The resulting `a.out` is a binary executable that you coul
 
 For more information about where this binary will run, see here:
 
-- [[Binary Compatibility|Binary Compatibility]]
+- [Binary Compatibility](https://github.com/learnclang/current/issues/2)
 
 #### Extra Credit
 
