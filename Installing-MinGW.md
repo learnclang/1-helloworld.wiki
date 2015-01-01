@@ -7,3 +7,5 @@ Description about `minGW installation manager` and what to select
 Tweaking environment variables
 
 Restart
+
+#### [`Next: Writing hello world ->`](MinGW Writing `hello world`)
