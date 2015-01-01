@@ -9,4 +9,4 @@ int main()
 }
 ```
 
-#### [`Next: Compilation ->`](MingGW Compilation)
+#### [`Next: Compilation ->`](MinGW Compilation)
