@@ -35,3 +35,4 @@ Compiling your first `Hello World` program.
   1. [[Installation|Installing MinGW]]
   1. [[Writing Code|MinGW Writing `hello world`]]
   1. [[Compilation|MinGW Compilation]]
+  1. [[Issues|MinGW Issues]]
