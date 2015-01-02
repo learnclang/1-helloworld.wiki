@@ -36,4 +36,4 @@ Compiling your first `Hello World` program.
   1. [[Writing Code|MinGW Writing `hello world`]]
   1. [[Compilation|MinGW Compilation]]
   1. [[Issues|MinGW Issues]]
-- [[Getting setup with Visual Studio|Getting setup with Visual Studio]]
+- [[Getting setup with VS|Getting setup with Visual Studio]]
