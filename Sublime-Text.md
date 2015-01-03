@@ -27,5 +27,20 @@ Paste the following into a new build system, replace `clang` with the compiler o
 }
 ```
 
+### Linting
 
+Linting means to interactively highlight errors in your code as you go. It's incredibly useful and I encourage you to give it a try if you haven't already. I mean in any programming language, not just C or C++.
+
+To get it up and running with Sublime, you'll need Clang which is really easy to install on Linux but a little more of a chore if you're on Windows so I'll give you the Windows version first.
+
+**To install linting for C in Sublime Text 3**.
+
+1. Install either [MinGW][mingw] or [Visual Studio][vs]
+2. [Install Clang][clang]
+3. Install [SublimeLinter-contrib-clang][sublime]
+
+[sublime]: https://packagecontrol.io/packages/SublimeLinter-contrib-clang
+[vs]: www.visualstudio.com
+[mingw]: http://www.mingw.org/
+[clang]: http://llvm.org/releases/download.html
 [sublime]: http://www.sublimetext.com/3
