@@ -7,7 +7,6 @@ Install `MinGW` using the following steps (based on [this][install_link])
 * Select the button Install. The dialog Step 1: Specify Installation Preferences is opened.
     * Enter C:\MinGW (or any other valid directory name in the text input Installation Directory.
     * Check all checkboxes.
-
 * Select the button Continue. After the installation is finished, the window MinGW Installation Manager is displayed.
     * Select the list item Basic Setup in the listbox on the left.
     * Check the following checkboxes in the listbox on the right:
