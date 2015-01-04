@@ -3,8 +3,8 @@ From there, just open it and go through the prompts, accepting license agreement
 
 XCode should automatically install XCode Command Line Tools, with no problem.  
 You can test this by opening Terminal and typing  
-`which gcc`
-Which for me returns  
+`which gcc`  
+Which for me returns    
 `/usr/bin/gcc`  
 From there, you can write the following program in a text editor and save it to a file called hello.c  
 `#include <stdio.h>`  
