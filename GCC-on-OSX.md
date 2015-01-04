@@ -9,10 +9,10 @@ Which for me returns
 From there, you can write the following program in a text editor and save it to a file called hello.c  
 `#include <stdio.h>`  
 
-`int main(){`  
-`    printf("hello, world\n");`  
-`    return 0;`  
-`}`
+```int main(){
+     printf("hello, world\n");
+     return 0;
+}```
   
 I advise making a scratch project for practicing, which is just a directory for testing stuff. 
 Normal project structure is as follows:
