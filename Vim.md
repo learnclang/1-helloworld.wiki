@@ -12,7 +12,7 @@ For more information on `make`, see [here](https://www.gnu.org/software/make).
 Create a new file named `Makefile` and copy the following text into it, replace `gcc` by the compiler of your choice.
 
 ```Makefile
-all: clean hello.c run
+all: run
 run: hello.c
     ./hello
 hello.c: clean
@@ -20,7 +20,7 @@ hello.c: clean
 clean:
     rm -f ./hello
 ```
-Now you can compile anthe program by calling `make` from the terminal or using the `:make` command within Vim.
+Now you can compile and execute the program by calling `make` from the terminal or using the `:make` command within Vim.
 
 > * `make` or `make all`: cleans, compiles and runs the program
 > * `make run`: execute the compiled program
