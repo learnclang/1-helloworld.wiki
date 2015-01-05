@@ -1,4 +1,4 @@
-There are many fancy plugins to convert Vim in a complete C/C++ IDE, this guide aims to keep things simple and configure the minimums necessary to compile and execute the helloWorld project.
+There are many fancy plugins to convert Vim into a complete C/C++ IDE, this guide aims to keep things simple and configure the minimums necessary to compile and execute the helloWorld project.
 
 To compile and run a C program within Vim, we are going to create a Makefile to setup the project build script and rely on `make` to do the heavy lifting for us.
 
@@ -25,11 +25,11 @@ Once compiled, you can run the executable from Vim typing `:!./hello`. Actually 
 
 You can generalize the call even further writing something like `:!./%:r`, where `%` is the filename and `:r` is an expansion option to get the root name only.
 
-> `:!%:r.exe` on Windows!?
+> `:!%:r.exe` on Windows?
 
 #### Automating all the things
 
 In order to facilitate things, you can map all of this to a single key (e.g. `<Leader>r`) adding this to your `.vimrc` file.
 ```vim
-map <Leader>r :w<CR>:make<CR>:copen<CR>:!clear&&./%:r<CR>
+map <Leader>r :w<CR>:make<CR>:!./%:r<CR>
 ```
