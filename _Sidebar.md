@@ -15,7 +15,7 @@ Compiling your first `Hello World` program.
         - [[Gcc|Gcc]]
     - Mac OSX
         - [[XCode|XCode]]
-        - [[GCC on OSX|GCC on OSX]]
+        - [[Gcc|GCC on OSX]]
 - [[Writing the code|Writing the code]]
 - [[Compiling the code|Compiling the code]]
 - [[Running the code|Running the code]]
