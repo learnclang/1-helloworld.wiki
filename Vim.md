@@ -1,4 +1,7 @@
+
 There are many fancy plugins to convert Vim into a complete C/C++ IDE, this guide aims to keep things simple and configure the minimums necessary to compile and execute the helloWorld project.
+
+![Vim's workflow](https://raw.githubusercontent.com/csaez/learningC/master/img/helloVim.gif)
 
 To compile and run a C program within Vim, we are going to create a Makefile to setup the project build script and rely on `make` to do the heavy lifting for us.
 
@@ -9,27 +12,24 @@ For more information on `make`, see [here](https://www.gnu.org/software/make).
 Create a new file named `Makefile` and copy the following text into it, replace `gcc` by the compiler of your choice.
 
 ```Makefile
-all: hello.c
+all: clean hello.c run
+run: hello.c
+    ./hello
 hello.c: clean
-   gcc ./hello.c -Wall -o ./hello
+    gcc ./hello.c -Wall -o ./hello
 clean:
-   rm -f ./hello
+    rm -f ./hello
 ```
-Now you can compile the program by calling `make` from the terminal or using the command `:make` from Vim.
+Now you can compile anthe program by calling `make` from the terminal or using the `:make` command within Vim.
 
-> You can also clean any old executable by calling `make clean` at your convenience.
+> * `make` or `make all`: cleans, compiles and runs the program
+> * `make run`: execute the compiled program
+> * `make hello.c`: cleans and compiles the hello.c source file
+> * `make clean`: cleans previous executables
 
-#### Running the executable from Vim
+#### Automate all the things
 
-Once compiled, you can run the executable from Vim typing `:!./hello`. Actually `:!` escapes vim commands and `./hello` is the line to execute a sibling file named `hello` (*nix style).
-
-You can generalize the call even further writing something like `:!./%:r`, where `%` is the filename and `:r` is an expansion option to get the root name only.
-
-> `:!%:r.exe` on Windows?
-
-#### Automating all the things
-
-In order to facilitate things, you can map all of this to a single key (e.g. `<Leader>r`) adding this to your `.vimrc` file.
+In order to facilitate things, you can map the make call + open a quickfix window with the compiler output to a key (e.g. `<Leader>r`) adding this to your `.vimrc` file.
 ```vim
-map <Leader>r :w<CR>:make<CR>:!./%:r<CR>
+map <Leader>r :make<CR>:copen<CR><CR>
 ```
