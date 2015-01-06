@@ -14,4 +14,4 @@ Below is a sampling of editors and instructions for how to use them with C.
 - [[Atom|atom]]
 - [[Vim|vim]]
 
-#### [[Next: Basic Workflow >>>|Basic Workflow]]
+#### [[Next: Tutorials >>>|Tutorials]]
