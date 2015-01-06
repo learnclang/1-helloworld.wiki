@@ -21,7 +21,7 @@ Compiling your first `Hello World` program.
 - [[Running the code|Running the code]]
 - [[Problems?|Problems?]]
 
-**Tutorials**
+**[[Tutorials|Tutorials]]**
 
 - [[Getting setup with GCC|Getting setup with GCC]]
   1. [[Introduction|GCC Introduction]]
