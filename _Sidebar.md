@@ -12,7 +12,7 @@ Compiling your first `Hello World` program.
         - [[Visual Studio|Getting setup with Visual Studio]]
         - [[MinGW|Getting setup with MinGW]]
     - Unix / Linux users
-        - [[Gcc|Gcc]]
+        - [[Gcc|Getting setup with GCC]]
     - Mac OSX
         - [[XCode|XCode]]
         - [[Gcc|GCC on OSX]]
@@ -28,6 +28,7 @@ Compiling your first `Hello World` program.
   1. [[Environment|GCC Preparing your environment]]
   1. [[Writing Code|GCC Writing `hello world`]]
   1. [[Compilation|GCC Compilation]]
+- [[Getting setup with GCC on OSX|GCC on OSX]]
 - [[Getting setup with Clang|Getting setup with Clang]]
   1. [[Introduction|Clang Introduction]]
   1. [[Compilation|Clang Compilation]]
