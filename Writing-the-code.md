@@ -8,5 +8,6 @@ For our first program, let's create a file called `hello_world.c` and type the f
 int main()
 {
     printf("hello, world\n");
+    return(0);
 }
 ```
