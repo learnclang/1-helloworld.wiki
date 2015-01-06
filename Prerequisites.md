@@ -3,7 +3,7 @@ In order to `compile` and `run` your first C program you will need the following
 * A plain text editor
 * A C compiler
 
-Though the text editor can be completely arbitrary, we will provide for instructions on getting hold of a compiler in this wiki. See the Tutorials in the sidebar for a practical walkthrough.
+This wiki is all about getting you started with a compiler.
 
 #### Text Editors
 
