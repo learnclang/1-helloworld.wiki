@@ -9,8 +9,8 @@ Compiling your first `Hello World` program.
 - [Binary Compatibility](https://github.com/learnclang/current/issues/2)
 - [[Which compiler should I use?|Which compiler should I use?]]
     - Windows users
-        - [[Visual Studio|Visual Studio]]
-        - [[MinGW|MinGW]]
+        - [[Visual Studio|Getting setup with Visual Studio]]
+        - [[MinGW|Getting setup with MinGW]]
     - Unix / Linux users
         - [[Gcc|Gcc]]
     - Mac OSX
