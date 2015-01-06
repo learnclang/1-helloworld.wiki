@@ -1,6 +1,6 @@
 ![image](https://cloud.githubusercontent.com/assets/2152766/5571500/44e77946-8f8a-11e4-9d08-e34664fd6c8d.png)
 
-A start-to-finish guide to compiling your first program using GCC under Ubuntu 12.04.
+A start-to-finish guide to compiling your first program using GCC under any platform.
 
 **Table of contents**
 
