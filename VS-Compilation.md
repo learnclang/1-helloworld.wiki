@@ -10,7 +10,7 @@ C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\Tools\Shortcut
 
 **Compiling**
 
-Go to the location where you saved the `hello.c` file, by typing the following into the Developer Command Prompt and compile it using the `cl` compiler:
+Go to the location where you saved the `hello.c` file and compile it using the `cl` compiler, by typing the following the in Developer Command Prompt:
 ```
 cd \src
 cl helloworld.c
