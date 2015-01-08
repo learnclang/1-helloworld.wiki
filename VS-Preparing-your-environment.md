@@ -17,10 +17,6 @@ Choose to create a new virtual machine, using all of the default settings that g
 
 Pick all the default options and go grab a cup of coffee.
 
-### Installing Internet Explorer 10 (or later)
-
-When you have installed Windows 7 and have logged in to the desktop, go [here](http://windows.microsoft.com/en-us/internet-explorer/download-ie) to download the latest version of Internet Explorer. Version 10 is required, but I downloaded version 11 when writing this.
-
 ### Installing the virtual machine utilities (optional)
 
 At first, you'll notice that your cursor lags a little bit and that the refresh rate is close to 12 fps. A virtual machine host such as Virtual Box and VMWare Workstation both ship with drivers for the client that enables various accelerations, mainly to enhance the interactivity of the cursor and refresh rate.
