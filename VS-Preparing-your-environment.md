@@ -29,4 +29,5 @@ Let's install this now.
 4. Click `Yes` whenever the installation wizard is requesting permission to install drivers
 5. Reboot
 
-#### [`Next: Writing hello world ->`](VS Writing `hello world`)
+
+#### [`Visual Studio installation ->`](VS Installation)
