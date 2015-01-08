@@ -6,12 +6,15 @@ When you have installed Windows 7 and have logged in to the desktop, go [here](h
 
 Download Visual Studio in .iso file format from [Microsoft](http://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx). I downloaded `Visual Studio Community with Update 4` when writing this guide.
 
-### Installing Visual Studio in a VirtualBox environment
+### Mounting the .iso file in VirtualBox
 
-1. When downloaded, go into the VirtualBox file menu and click `Devices` -> `CD/DVD Devices` -> `Choose a virtual CD/DVD disk file...`, navigate to the downloaded .iso file and select it.
-2. Use Windows Explorer to navigate to this CD, which by default is mounted to `D:\`.
-3. Browse the CD and execute the `vs_community` executable to start the Visual Studio installation.
-4. I'm leaving all of the options at default during installation, installing the full package, totaling at around 11 Gigabytes.
+When the .iso file has downloaded, go into the VirtualBox file menu and click `Devices` -> `CD/DVD Devices` -> `Choose a virtual CD/DVD disk file...`, navigate to the downloaded .iso file and select it.
+
+### Installing Visual Studio
+
+1. Use Windows Explorer to navigate to this CD, which by default is mounted to `D:\`.
+2. Browse the CD and execute the `vs_community` executable to start the Visual Studio installation.
+3. I'm leaving all of the options at default during installation, installing the full package, totaling at around 11 Gigabytes.
 
 Go get some exercise, because this will take quite some time to finish installing.
 
