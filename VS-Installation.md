@@ -18,7 +18,7 @@ Burn the .iso file to CD-ROM... (needs more clarification?)
 
 ### Installing Visual Studio
 
-1. Use Windows Explorer to navigate to this CD, which by default is mounted to `D:\`.
+1. Use Windows Explorer to navigate to the Visual Studio installation CD, which by default is mounted to `D:\`.
 2. Browse the CD and execute the `vs_community` executable to start the Visual Studio installation.
 3. I'm leaving all of the options at default during installation, installing the full package, totaling at around 11 Gigabytes.
 
