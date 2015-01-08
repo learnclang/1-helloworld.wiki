@@ -27,11 +27,10 @@ At first, you'll notice that your cursor lags a little bit and that the refresh 
 
 Let's install this now.
 
-1. In Virtual Box, under Devices
-2. Select `Insert Guest Additions CD Image`
-3. A new CD will be mounted (by default to `D:`) and can be accessed through Windows Explorer
-4. Go into the CD and execute `VBoxWindowsAdditions`
-5. Click `Yes` whenever the installation wizard is requesting permission to install drivers
-6. Reboot
+1. In Virtual Box, under Devices, select `Insert Guest Additions CD Image`
+2. A new CD will be mounted (by default to `D:`) and can be accessed through Windows Explorer
+3. Go into the CD and execute `VBoxWindowsAdditions`
+4. Click `Yes` whenever the installation wizard is requesting permission to install drivers
+5. Reboot
 
 #### [`Next: Writing hello world ->`](VS Writing `hello world`)
