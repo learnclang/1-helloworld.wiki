@@ -1,0 +1,16 @@
+### Installing Internet Explorer 10 (or later)
+
+When you have installed Windows 7 and have logged in to the desktop, go [here](http://windows.microsoft.com/en-us/internet-explorer/download-ie) to download the latest version of Internet Explorer. Version 10 is required, but I downloaded version 11 when writing this.
+
+### Downloading and installing Visual Studio
+
+1. Download Visual Studio in .iso file format from [here](http://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx). I downloaded `Visual Studio Community with Update 4` when writing this guide.
+2. When downloaded, go into the VirtualBox file menu and click `Devices` -> `CD/DVD Devices`, you will find `Choose a virtual CD/DVD disk file...`, navigate to the downloaded .iso file and select it.
+4. Use Windows Explorer to navigate to this CD, which by default is mounted to `D:\`.
+5. Browse the CD and execute the `vs_community` executable.
+6. I'm leaving all of the options at default during installation, installing the full package, totaling at around 11 Gigabytes.
+
+Grab a very large cup of tea, because this will take quite some time to install.
+
+
+#### [`Next: Writing hello world ->`](VS Writing `hello world`)
