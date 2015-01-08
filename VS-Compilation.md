@@ -7,7 +7,7 @@ It can be found under the `Start button` -> `Visual Studio 2013` -> `Visual Stud
 
 **Compiling**
 
-Go to the location where you saved the `helloworld.c` file and compile it using the `cl` compiler, by typing the following the in Developer Command Prompt:
+Go to the location where you saved the `helloworld.c` file and compile it using the `cl` C/C++ compiler, by typing the following the in Developer Command Prompt:
 ```
 cd \src
 cl helloworld.c
