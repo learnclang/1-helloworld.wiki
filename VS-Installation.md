@@ -6,9 +6,15 @@ When you have installed Windows 7 and have logged in to the desktop, go [here](h
 
 Download Visual Studio in .iso file format from [Microsoft](http://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx). I downloaded `Visual Studio Community with Update 4` when writing this guide.
 
-### Mounting the .iso file in VirtualBox
+### Mounting the .iso file
+
+**If you are running in a VirtualBox environment**
 
 When the .iso file has downloaded, go into the VirtualBox file menu and click `Devices` -> `CD/DVD Devices` -> `Choose a virtual CD/DVD disk file...`, navigate to the downloaded .iso file and select it.
+
+**If you are not running in a VirtualBox environment**
+
+Burn the .iso file to CD-ROM... (needs more clarification?)
 
 ### Installing Visual Studio
 
