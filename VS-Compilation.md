@@ -2,7 +2,7 @@
 
 **Launching the Developer Command Prompt**
 
-Launch the `Developer Command Prompt for VS2013` tool, located under the `Start button`.
+Launch the `Developer Command Prompt for VS2013` tool.
 It can be found under the `Start button` -> `Visual Studio 2013` -> `Visual Studio Tools` or directly under
 ```
 C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\Tools\Shortcut
