@@ -13,7 +13,7 @@ I will be running on a Windows 7 Professional 64-bit machine, running another co
 
 ### Starting VirtualBox
 
-Choose to create a new virtual machine, using all of the default settings that go with a Windows 64-bit setup. I typically give it a little more memory, such as 2048 mb. Once started, it will ask you for an installation disk. Simply point it to your Windows 7 DVD that you downloaded above.
+Choose to create a new virtual machine, using all of the default settings that go with a Windows 64-bit setup. I typically give it a little more memory, such as 2048 mb. Since Visual Studio is very large (11 Gigabytes if installed with all bells and whistles), you should make sure you are creating a large enough drive. I'm creating a 50GB drive. Once started, it will ask you for an installation disk. Simply point it to your Windows 7 DVD that you downloaded above.
 
 Pick all the default options and go grab a cup of coffee.
 
