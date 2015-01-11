@@ -4,7 +4,7 @@ For example, Maya 2014 works with XCode 4.3.3 with (I believe) the 10.8 SDK and 
 
 Apple makes it hard to get older versions of XCode or the SDK separately(I'm not even sure if you can get the SDK without XCode). If you have any internet savvy, you'll be able to find and download an older version. 
 
-However, for our purposes here, this is of no consequence. We'll be building the simple [Rock Paper Scissors Tutorial](https://github.com/learnclang/screencast-rps/tree/episode-02_pointers) from scratch within XCode. For the purposes of this tutorial, we'll be building it as a Command Line Tool and not as a graphic interface. I will append to this at a later time, when it is more imperative and I have more time.
+However, for our purposes here, this is of no consequence. We'll be building the simple [Rock Paper Scissors Tutorial](https://github.com/learnclang/screencast-rps/tree/episode-02_pointers) from scratch within XCode. For the purposes of this tutorial, we'll be building it as a Command Line Tool and not as a graphic interface. I will append to this at a later time, when it is more imperative and I have more time. If you're following along with the Hello, World program, you can simply swap out the code with [the helloworld.c code](https://github.com/learnclang/1-helloworld/blob/master/hello_world.c). The images will show the Rock Paper Scissors code, to which you can refer back here whenever you get to that lesson. Also, if you're still in the Hello World phase, you do not need to do the Terminal stuff in the final step, you can merely stop after Running CMD+R. 
 
 After downloading, installing, and agreeing to the Terms & Conditions stuff, boot up XCode. You will not see a splash screen, as XCode does not have a default open window or splash screen. Instead, go to the menu bar, go to File > New > Project.
 ![xcodetutorial_startwindow](https://cloud.githubusercontent.com/assets/3489076/5696856/e2f9f902-9993-11e4-9339-ae900980b854.png)
@@ -74,7 +74,9 @@ You can also use the Issue Navigator(again, left sidebar, the triangle exclamati
 You can go ahead and build now, in a few different ways, each with a different result. 
 I hit CMD + R, usually just testing stuff out, however with the way this RPS program is built, it's not really useful. 
 CMD + R will build and run the code, but we can't do that with this code, because this is a Command Line Tool and needs to be passed in two arguments.
-Using CMD + R will bring up a console at the bottom of the screen, as shown below.
+Using CMD + R will bring up a console at the bottom of the screen, as shown below. 
+
+If you're following with the Hello, World code you can stop here. The succeeding Terminal step is not useful to the Hello, World.
 
 
 ![xcodetutorial_cmdr](https://cloud.githubusercontent.com/assets/3489076/5696867/2a56cfaa-9994-11e4-9205-1b8ae3673227.png)
