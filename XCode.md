@@ -72,7 +72,7 @@ As you can see in the image, there are two warnings in the left sidebar(of the c
 You can also use the Issue Navigator(again, left sidebar, the triangle exclamation mark icon) to see them in a list format. Build Errors will also show here with a red stop sign icon. 
 
 You can go ahead and build now, in a few different ways, each with a different result. 
-I hit CMD + R, usually just testing stuff out, however with the way this RPS program is built, it's not really useful. 
+I hit CMD + R, usually just testing stuff out, however with the way this RPS program is built, it's not really useful - but it is exactly what we need for the Hello, World program. 
 CMD + R will build and run the code, but we can't do that with this code, because this is a Command Line Tool and needs to be passed in two arguments.
 Using CMD + R will bring up a console at the bottom of the screen, as shown below. 
 
