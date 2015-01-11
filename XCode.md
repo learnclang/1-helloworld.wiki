@@ -1,4 +1,4 @@
-1. Download XCode from the App Store. I think it's around 5 gigs and on a fast connection will probably take about an hour to download and install. The current version is 6.1.1. This ships with the OSX 10.10 SDK for OS X and the iOS8.1 SDK. This may not always be what you need for your specific needs, particularly with application plug-in development. 
+Download XCode from the App Store. I think it's around 5 gigs and on a fast connection will probably take about an hour to download and install. The current version is 6.1.1. This ships with the OSX 10.10 SDK for OS X and the iOS8.1 SDK. This may not always be what you need for your specific needs, particularly with application plug-in development. 
 
 For example, Maya 2014 works with XCode 4.3.3 with (I believe) the 10.8 SDK and Maya 2015 is only confirmed to work with XCode 5.0.2 which uses the 10.8 SDK(and maybe 10.9). I, however, use Maya 2015 with XCode 6.1.1 and the 10.10 and I have(yet) to run into problems, although I'm sure I will. [You can view the tutorial I wrote for Maya Plugins with XCode here.](http://www.alexwidener.com/tutorials/2015/1/10/setting-up-xcode-for-maya)
 
