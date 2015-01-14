@@ -1,7 +1,7 @@
 
 There are many fancy plugins to convert Vim into a complete C/C++ IDE, this guide aims to keep things simple and configure the minimums necessary to compile and execute the helloWorld project.
 
-![Vim's workflow](https://raw.githubusercontent.com/csaez/learningC/master/img/helloVim.gif)
+![Vim's workflow](https://cloud.githubusercontent.com/assets/2292742/5744414/6e0be0e2-9bff-11e4-876e-89120346e352.gif)
 
 To compile and run a C program within Vim, we are going to create a Makefile to setup the project build script and rely on `make` to do the heavy lifting for us.
 
