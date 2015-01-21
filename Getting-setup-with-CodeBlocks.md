@@ -1,4 +1,4 @@
-A start-to-finish guide to compiling your first program using CodeBlocks under Linux Xubuntu
+A start-to-finish guide to compiling your first program using CodeBlocks under Linux
 
 **Table of contents**
 
