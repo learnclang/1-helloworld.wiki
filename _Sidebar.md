@@ -13,7 +13,7 @@ Compiling your first `Hello World` program.
         - [[MinGW|Getting setup with MinGW]]
     - Unix / Linux users
         - [[Gcc|Getting setup with GCC]]
-        - [[CodeBlocks|Getting setup with CodeBlocks]
+        - [[CodeBlocks|Getting setup with CodeBlocks]]
     - Mac OSX
         - [[XCode|XCode]]
         - [[Gcc|GCC on OSX]]
