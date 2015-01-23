@@ -22,5 +22,5 @@ otherwhise install gcc,later click "ok"
 	click "next"
 	click "finish"
 
-#### [`Next: Build and Run "hello world" ->`](CodeBlocks BuildRun `hello world`)
+#### [`Next: Build and Run "hello world" ->`](CodeBlocks Compilation)
 
