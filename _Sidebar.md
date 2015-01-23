@@ -48,7 +48,7 @@ Compiling your first `Hello World` program.
   1. [[Compilation|VS Compilation]]
 - [[Getting setup with CodeBlocks|Getting setup with CodeBlocks]]
   1. [[Introduction|CodeBlocks Introduction]]
-  1. [[Installation|CodeBlocks Installing]]
+  1. [[Installation|CodeBlocks Installation]]
   1. [[Writing Code|CodeBlocks Writing `hello world`]]
   1. [[Compilation|CodeBlocks Compilation]]
 - [[Getting setup with QtCreator|Getting setup with QtCreator]]
